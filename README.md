@@ -31,3 +31,13 @@ Large merchants may negotiate lower pricing. A rise in volume could coexist with
 
 ## Sources
 [Stripe 2025 update and tender announcement](https://stripe.com/newsroom/news/stripe-2025-update) and [2025 annual letter](https://stripe.com/annual-updates/2025). Company reported figures. Educational screening exercise.
+
+## Research interpretation
+
+**Working view.** Distribution through payments may support adjacent products, but disclosed volume cannot establish revenue or fair value.
+
+**Evidence and calculation.** A fictional 1tn volume at 5, 10 and 15 basis points produces 0.5bn, 1.0bn and 1.5bn of net revenue. These are sensitivities, not Stripe estimates.
+
+**Counterargument.** Large merchants may negotiate lower pricing, and private share rights can differ from a tender reference.
+
+**Decision and monitoring.** Defer valuation judgment until cohort gross profit, retention, concentration and share rights are available.
