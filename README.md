@@ -1,5 +1,14 @@
 # Stripe | Private market screening memorandum
 
+## Visual analysis
+
+![Scenario analysis](scenario-chart.svg)
+
+Fictional 1tn payment volume and assumed net take rates. This is not a Stripe revenue estimate.
+
+[Calculation code](analysis.py)
+
+
 **Research date** December 2026 · **Evidence** 2025 annual letter and February 2026 tender announcement · **Stage** Growth company screening.
 
 ## Decision
